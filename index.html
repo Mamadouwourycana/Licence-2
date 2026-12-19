@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Portfolio - Mamadou Woury Camara</title>
+  </head>
+
+  <body class="bg-black text-white font-['Playfair_Display']">
+    <!-- MENU FIXE -->
+    <header
+      class="fixed top-0 left-0 z-50 w-full bg-[#0A0A0A] border-b border-[#F20D45]/40"
+    >
+      <nav
+        class="max-w-6xl mx-auto min-h-[65px] px-4 flex justify-between items-center"
+      >
+        <div class="w-10 h-10 rounded-full overflow-hidden">
+          <img
+            src="images (6).jpg"
+            alt="Logo"
+            class="w-full h-full object-cover"
+          />
+        </div>
+
+        <div
+          class="flex flex-wrap justify-end items-center gap-3 md:gap-6 text-xs md:text-sm"
+        >
+          <a href="#accueil" class="hover:text-[#F20D45]">Accueil</a>
+          <a href="#apropos" class="hover:text-[#F20D45]">À propos</a>
+          <a href="#projets" class="hover:text-[#F20D45]">Projets</a>
+          <a href="#competences" class="hover:text-[#F20D45]">Compétences</a>
+          <a href="#contact" class="hover:text-[#F20D45]">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- PRESENTATION PRINCIPALE -->
+    <section id="accueil" class="max-w-6xl mx-auto px-5 pt-28 pb-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-3xl md:text-4xl font-bold leading-tight">
+            Bonjour, je suis Mamadou
+            <span class="block text-[#F20D45]">Woury Camara</span>
+          </h1>
+
+          <p class="text-gray-300 text-sm mt-4 leading-6">
+            Étudiant en Génie Logiciel, passionné par la programmation, la
+            création de solutions numériques et l'innovation.
+          </p>
+
+          <div class="flex flex-wrap gap-3 mt-6">
+            <a
+              href="#projets"
+              class="bg-[#F20D45] px-5 py-3 rounded text-sm font-bold"
+            >
+              Découvrir mes projets
+            </a>
+
+            <a
+              href="#contact"
+              class="border border-[#F20D45] px-5 py-3 rounded text-sm"
+            >
+              Me contacter
+            </a>
+          </div>
+
+          <div class="flex gap-4 mt-7">
+            <div
+              class="w-[40px] h-[40px] border-red-500 border-2 rounded-full flex justify-center items-center"
+            >
+            <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24">
+  <path d="M0 0h24v24H0z" fill="none" />
+  <path fill="#fff" fill-rule="evenodd" d="M9.429 8.969h3.714v1.85c.535-1.064 1.907-2.02 3.968-2.02c3.951 0 4.889 2.118 4.889 6.004V22h-4v-6.312c0-2.213-.535-3.461-1.897-3.461c-1.889 0-2.674 1.345-2.674 3.46V22h-4zM2.57 21.83h4V8.799h-4zM7.143 4.55a2.53 2.53 0 0 1-.753 1.802a2.57 2.57 0 0 1-1.82.748a2.6 2.6 0 0 1-1.818-.747A2.55 2.55 0 0 1 2 4.55c0-.677.27-1.325.753-1.803A2.58 2.58 0 0 1 4.571 2c.682 0 1.336.269 1.819.747s.753 1.126.753 1.803" clip-rule="evenodd" />
+</svg>
+          </div>
+            <div
+              class="w-[40px] h-[40px] border-red-500 border-2 rounded-full flex justify-center items-center"
+            >
+            <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24">
+  <path d="M0 0h24v24H0z" fill="none" />
+  <path fill="#fff" d="M14.2 2.875A4.625 4.625 0 0 0 9.575 7.5v2.575H7.1c-.124 0-.225.1-.225.225v3.4c0 .124.1.225.225.225h2.475V20.9c0 .124.1.225.225.225h3.4c.124 0 .225-.1.225-.225v-6.975h2.497c.103 0 .193-.07.218-.17l.85-3.4a.225.225 0 0 0-.218-.28h-3.347V7.5a.775.775 0 0 1 .775-.775h2.6c.124 0 .225-.1.225-.225V3.1c0-.124-.1-.225-.225-.225z" />
+</svg>
+          </div>
+            <div
+              class="w-[40px] h-[40px] border-red-500 border-2 rounded-full flex justify-center items-center"
+            >
+            <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24">
+  <path d="M0 0h24v24H0z" fill="none" />
+  <path fill="#fff" d="M12 8.75a3.25 3.25 0 1 0 0 6.5a3.25 3.25 0 0 0 0-6.5" />
+  <path fill="#fff" fill-rule="evenodd" d="M6.77 3.082a47.5 47.5 0 0 1 10.46 0c1.899.212 3.43 1.707 3.653 3.613a45.7 45.7 0 0 1 0 10.61c-.223 1.906-1.754 3.401-3.652 3.614a47.5 47.5 0 0 1-10.461 0c-1.899-.213-3.43-1.708-3.653-3.613a45.7 45.7 0 0 1 0-10.611C3.34 4.789 4.871 3.294 6.77 3.082M17 6a1 1 0 1 0 0 2a1 1 0 0 0 0-2m-9.75 6a4.75 4.75 0 1 1 9.5 0a4.75 4.75 0 0 1-9.5 0" clip-rule="evenodd" />
+</svg>
+          </div>
+            <div
+              class="w-[40px] h-[40px] border-red-500 border-2 rounded-full flex justify-center items-center"
+            > 
+            <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 1024 1024">
+  <path d="M0 0h1024v1024H0z" fill="none" />
+  <path fill="#fff" d="M960 509.2c0-2.2 0-4.7-.1-7.6c-.1-8.1-.3-17.2-.5-26.9c-.8-27.9-2.2-55.7-4.4-81.9c-3-36.1-7.4-66.2-13.4-88.8a139.52 139.52 0 0 0-98.3-98.5c-28.3-7.6-83.7-12.3-161.7-15.2c-37.1-1.4-76.8-2.3-116.5-2.8c-13.9-.2-26.8-.3-38.4-.4h-29.4c-11.6.1-24.5.2-38.4.4c-39.7.5-79.4 1.4-116.5 2.8c-78 3-133.5 7.7-161.7 15.2A139.35 139.35 0 0 0 82.4 304C76.3 326.6 72 356.7 69 392.8c-2.2 26.2-3.6 54-4.4 81.9c-.3 9.7-.4 18.8-.5 26.9c0 2.9-.1 5.4-.1 7.6v5.6c0 2.2 0 4.7.1 7.6c.1 8.1.3 17.2.5 26.9c.8 27.9 2.2 55.7 4.4 81.9c3 36.1 7.4 66.2 13.4 88.8c12.8 47.9 50.4 85.7 98.3 98.5c28.2 7.6 83.7 12.3 161.7 15.2c37.1 1.4 76.8 2.3 116.5 2.8c13.9.2 26.8.3 38.4.4h29.4c11.6-.1 24.5-.2 38.4-.4c39.7-.5 79.4-1.4 116.5-2.8c78-3 133.5-7.7 161.7-15.2c47.9-12.8 85.5-50.5 98.3-98.5c6.1-22.6 10.4-52.7 13.4-88.8c2.2-26.2 3.6-54 4.4-81.9c.3-9.7.4-18.8.5-26.9c0-2.9.1-5.4.1-7.6zm-72 5.2c0 2.1 0 4.4-.1 7.1c-.1 7.8-.3 16.4-.5 25.7c-.7 26.6-2.1 53.2-4.2 77.9c-2.7 32.2-6.5 58.6-11.2 76.3c-6.2 23.1-24.4 41.4-47.4 47.5c-21 5.6-73.9 10.1-145.8 12.8c-36.4 1.4-75.6 2.3-114.7 2.8c-13.7.2-26.4.3-37.8.3h-28.6l-37.8-.3c-39.1-.5-78.2-1.4-114.7-2.8c-71.9-2.8-124.9-7.2-145.8-12.8c-23-6.2-41.2-24.4-47.4-47.5c-4.7-17.7-8.5-44.1-11.2-76.3c-2.1-24.7-3.4-51.3-4.2-77.9c-.3-9.3-.4-18-.5-25.7c0-2.7-.1-5.1-.1-7.1v-4.8c0-2.1 0-4.4.1-7.1c.1-7.8.3-16.4.5-25.7c.7-26.6 2.1-53.2 4.2-77.9c2.7-32.2 6.5-58.6 11.2-76.3c6.2-23.1 24.4-41.4 47.4-47.5c21-5.6 73.9-10.1 145.8-12.8c36.4-1.4 75.6-2.3 114.7-2.8c13.7-.2 26.4-.3 37.8-.3h28.6l37.8.3c39.1.5 78.2 1.4 114.7 2.8c71.9 2.8 124.9 7.2 145.8 12.8c23 6.2 41.2 24.4 47.4 47.5c4.7 17.7 8.5 44.1 11.2 76.3c2.1 24.7 3.4 51.3 4.2 77.9c.3 9.3.4 18 .5 25.7c0 2.7.1 5.1.1 7.1zM423 646l232-135l-232-133z" />
+</svg>
+          </div>
+          </div>
+        </div>
+
+        <div class="flex justify-center">
+          <img
+            src="portofolio.png"
+            alt="Portrait de Mamadou Woury Camara"
+            class="w-full max-w-[420px] h-[350px] object-cover object-center rounded-2xl"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- A PROPOS DE MOI -->
+    <section id="apropos" class="max-w-6xl mx-auto px-5 py-5">
+      <div
+        class="border border-dashed border-[#F20D45] rounded-2xl p-5 md:p-7 bg-[#0D0809]"
+      >
+        <h2 class="text-2xl font-bold mb-6">
+          <span class="text-[#F20D45]">♟</span>
+          À propos de moi
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <p class="text-gray-300 text-sm leading-6">
+              Je suis Mamadou Woury Camara, étudiant en Licence 2 Génie
+              Logiciel. Je suis passionné par le développement web et mobile
+              ainsi que par la création de solutions numériques innovantes. Mon
+              objectif est de développer mes compétences et de concevoir des
+              applications utiles.
+            </p>
+
+            <a
+              href="#contact"
+              class="inline-block border border-[#F20D45] px-5 py-2 mt-5 rounded"
+            >
+              En savoir plus
+              <span class="text-[#F20D45]"> ❯</span>
+            </a>
+          </div>
+
+          <div class="md:border-l border-gray-500 md:pl-8">
+            <ul class="space-y-4 text-sm text-gray-300">
+              <li>
+                <span class="text-[#F20D45]">♥</span>
+                Développement web
+              </li>
+
+              <li>
+                <span class="text-[#F20D45]">♥</span>
+                Développement mobile
+              </li>
+
+              <li>
+                <span class="text-[#F20D45]">♥</span>
+                Travail en équipe
+              </li>
+
+              <li>
+                <span class="text-[#F20D45]">♥</span>
+                Créativité et innovation
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-6 mt-7 text-xs text-gray-400">
+          <span>📍 Dakar, Sénégal</span>
+          <span>🎓 Génie Logiciel</span>
+          <span>✉ Contact professionnel</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MES PROJETS -->
+    <section id="projets" class="max-w-6xl mx-auto px-5 py-8">
+      <div class="flex justify-between items-center mb-5">
+        <h2 class="text-2xl font-bold">Mes projets</h2>
+
+        <a href="#projets" class="bg-[#F20D45] px-5 py-2 rounded text-sm">
+          Voir plus
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div
+          class="border border-dashed border-[#F20D45] p-2 rounded-lg flex gap-3"
+        >
+          <img
+            src="projet_gestion_scolaire (1).png"
+            alt="Projet web"
+            class="w-1/2 h-28 object-cover rounded"
+          />
+
+          <div class="flex flex-col justify-center">
+            <h3 class="font-bold text-sm">Gestion scolaire</h3>
+            <p class="text-gray-400 text-xs mt-2">
+              Une application de gestion scolaire.
+            </p>
+            <div class="flex gap-2 mt-3">
+              <span class="bg-[#F20D45] px-2 py-1 rounded text-[10px]"
+                >PHP</span
+              >
+              <span class="bg-[#F20D45] px-2 py-1 rounded text-[10px]"
+                >Tailwind</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="border border-dashed border-[#F20D45] p-2 rounded-lg flex gap-3"
+        >
+          <img
+            src="projet_resto_awa.png"
+            alt="Projet design"
+            class="w-1/2 h-28 object-cover rounded"
+          />
+
+          <div class="flex flex-col justify-center">
+            <h3 class="font-bold text-sm">Resto Awa</h3>
+            <p class="text-gray-400 text-xs mt-2">
+              Site web de présentation et restauration.
+            </p>
+            <div class="flex gap-2 mt-3">
+              <span class="bg-[#F20D45] px-2 py-1 rounded text-[10px]"
+                >PHP</span
+              >
+              <span class="bg-[#F20D45] px-2 py-1 rounded text-[10px]"
+                >Web</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="border border-dashed border-[#F20D45] p-2 rounded-lg flex gap-3"
+        >
+          <img
+            src="projet_portfolio.png"
+            alt="Projet application"
+            class="w-1/2 h-28 object-cover rounded"
+          />
+
+          <div class="flex flex-col justify-center">
+            <h3 class="font-bold text-sm">Gestion de produits</h3>
+            <p class="text-gray-400 text-xs mt-2">
+              Application de gestion des produits.
+            </p>
+            <div class="flex gap-2 mt-3">
+              <span class="bg-[#F20D45] px-2 py-1 rounded text-[10px]"
+                >PHP</span
+              >
+              <span class="bg-[#F20D45] px-2 py-1 rounded text-[10px]"
+                >MySQL</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MES COMPETENCES -->
+    <section id="competences" class="max-w-6xl mx-auto px-5 py-8">
+      <h2 class="text-2xl font-bold mb-6">Mes compétences</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- COLONNE 1 -->
+        <div class="space-y-6">
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span>HTML & CSS</span>
+              <span>80%</span>
+            </div>
+            <div class="w-full h-2 bg-gray-400 rounded-full">
+              <div class="w-[80%] h-2 bg-[#F20D45] rounded-full"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span>JavaScript</span>
+              <span>50%</span>
+            </div>
+            <div class="w-full h-2 bg-gray-400 rounded-full">
+              <div class="w-[50%] h-2 bg-[#F20D45] rounded-full"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span>PHP</span>
+              <span>65%</span>
+            </div>
+            <div class="w-full h-2 bg-gray-400 rounded-full">
+              <div class="w-[65%] h-2 bg-[#F20D45] rounded-full"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span>Réseau</span>
+              <span>60%</span>
+            </div>
+            <div class="w-full h-2 bg-gray-400 rounded-full">
+              <div class="w-[60%] h-2 bg-[#F20D45] rounded-full"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- COLONNE 2 -->
+        <div class="space-y-6">
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span>Figma</span>
+              <span>96%</span>
+            </div>
+            <div class="w-full h-2 bg-gray-400 rounded-full">
+              <div class="w-[96%] h-2 bg-[#F20D45] rounded-full"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span>Communication</span>
+              <span>45%</span>
+            </div>
+            <div class="w-full h-2 bg-gray-400 rounded-full">
+              <div class="w-[45%] h-2 bg-[#F20D45] rounded-full"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span>WordPress</span>
+              <span>70%</span>
+            </div>
+            <div class="w-full h-2 bg-gray-400 rounded-full">
+              <div class="w-[70%] h-2 bg-[#F20D45] rounded-full"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between text-sm mb-2">
+              <span>Développement personnel</span>
+              <span>80%</span>
+            </div>
+            <div class="w-full h-2 bg-gray-400 rounded-full">
+              <div class="w-[80%] h-2 bg-[#F20D45] rounded-full"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- POURCENTAGE -->
+        <div class="flex flex-col justify-center items-center">
+          <div
+            class="w-32 h-32 rounded-full border-4 border-[#F20D45] flex justify-center items-center"
+          >
+            <span class="text-3xl font-bold">90%</span>
+          </div>
+
+          <p class="mt-4 text-sm text-gray-300">Satisfaction</p>
+
+          <p class="text-xs text-gray-500 mt-2">Étudiant - Travail</p>
+        </div>
+      </div>
+
+      <!-- CARTES INFERIEURES -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8">
+        <div class="bg-[#7552B8] rounded-lg p-4 text-sm">
+          <h3 class="font-bold">🎓 Mes parcours</h3>
+          <p class="text-xs mt-2">2025 - 2026 : Licence 1 Génie Logiciel</p>
+          <p class="text-xs mt-2">2026 - 2027 : Licence 2 Génie Logiciel</p>
+        </div>
+
+        <div class="bg-[#7552B8] rounded-lg p-4 text-sm">
+          <h3 class="font-bold">💻 Mes objectifs</h3>
+          <p class="text-xs mt-2">
+            Développer mes compétences en programmation et réaliser des projets
+            professionnels.
+          </p>
+        </div>
+
+        <div class="bg-[#7552B8] rounded-lg p-4 text-sm">
+          <h3 class="font-bold">🏆 Mes ambitions</h3>
+          <p class="text-xs mt-2">
+            Devenir développeur professionnel et créer des solutions innovantes.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PIED DE PAGE -->
+    <footer
+      id="contact"
+      class="mt-10 bg-gradient-to-r from-[#E51D2A] to-[#B94E79]"
+    >
+      <div
+        class="max-w-6xl mx-auto px-5 py-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-7"
+      >
+        <div>
+          <h3 class="font-bold text-lg mb-3">Restons en contact.</h3>
+          <p class="text-xs leading-5">
+            Retrouvons-nous pour échanger sur les projets et les opportunités.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-bold mb-3 text-sm">Liens utiles</h3>
+          <ul class="text-xs space-y-2">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#competences">Compétences</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-bold mb-3 text-sm">Informations</h3>
+          <ul class="text-xs space-y-2">
+            <li>Mentions légales</li>
+            <li>Confidentialité</li>
+            <li>Conditions d'utilisation</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-bold mb-3 text-sm">Suivez-nous</h3>
+          <p class="text-xs mb-3">Retrouvez-moi sur les réseaux sociaux.</p>
+
+          <div class="flex gap-3 text-sm">
+            <a href="">Facebook</a>
+            <a href="">Instagram</a>
+            <a href="">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
