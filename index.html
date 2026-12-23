@@ -13,34 +13,53 @@
 
     <title>Portfolio - Mamadou Woury Camara</title>
   </head>
-
   <body class="bg-black text-white font-['Playfair_Display']">
     <!-- MENU FIXE -->
-    <header
-      class="fixed top-0 left-0 z-50 w-full bg-[#0A0A0A] border-b border-[#F20D45]/40"
-    >
-      <nav
-        class="max-w-6xl mx-auto min-h-[65px] px-4 flex justify-between items-center"
-      >
-        <div class="w-10 h-10 rounded-full overflow-hidden">
-          <img
-            src="8b66ccbb8b6226847404d8dd4a8d687b.jpg"
-            alt="Logo"
-            class="w-full h-full object-cover"
-          />
-        </div>
+   ```html
+<header class="fixed top-0 left-0 z-50 w-full bg-[#0A0A0A] border-b border-[#F20D45]/40">
 
-        <div
-          class="flex flex-wrap justify-end items-center gap-3 md:gap-6 text-xs md:text-sm"
-        >
-          <a href="#accueil" class="hover:text-[#F20D45]">Accueil</a>
-          <a href="A propos.html" class="hover:text-[#F20D45]">À propos</a>
-          <a href="#projets" class="hover:text-[#F20D45]">Projets</a>
-          <a href="#competences" class="hover:text-[#F20D45]">Compétences</a>
-          <a href="#contact" class="hover:text-[#F20D45]">Contact</a>
-        </div>
-      </nav>
-    </header>
+  <nav class="max-w-6xl mx-auto min-h-[65px] px-4 flex justify-between items-center">
+
+    <!-- Logo -->
+    <div class="w-10 h-10 rounded-full overflow-hidden">
+      <img
+        src="8b66ccbb8b6226847404d8dd4a8d687b.jpg"
+        alt="Logo"
+        class="w-full h-full object-cover"
+      />
+    </div>
+
+    <!-- Navigation ordinateur -->
+    <div class="hidden md:flex items-center gap-6 text-sm">
+      <a href="#accueil" class="hover:text-[#F20D45]">Accueil</a>
+      <a href="A propos.html" class="hover:text-[#F20D45]">À propos</a>
+      <a href="projets.html" class="hover:text-[#F20D45]">Projets</a>
+      <a href="#competences" class="hover:text-[#F20D45]">Compétences</a>
+      <a href="#contact" class="hover:text-[#F20D45]">Contact</a>
+    </div>
+
+    <!-- Bouton hamburger mobile -->
+    <button onclick="document.getElementById('mobileMenu').classList.toggle('hidden')"
+      class="md:hidden text-white text-3xl">
+      ☰
+    </button>
+
+  </nav>
+
+  <!-- Menu mobile -->
+  <div id="mobileMenu" class="hidden md:hidden bg-[#0A0A0A] border-t border-[#F20D45]/40 p-5">
+
+    <div class="flex flex-col gap-5 text-sm">
+      <a href="#accueil" class="hover:text-[#F20D45]">Accueil</a>
+      <a href="A propos.html" class="hover:text-[#F20D45]">À propos</a>
+      <a href="projets.html" class="hover:text-[#F20D45]">Projets</a>
+      <a href="#competences" class="hover:text-[#F20D45]">Compétences</a>
+      <a href="#contact" class="hover:text-[#F20D45]">Contact</a>
+    </div>
+
+  </div>
+
+</header>
 
     <!-- PRESENTATION PRINCIPALE -->
     <section id="accueil" class="max-w-6xl mx-auto px-5 pt-28 pb-12">

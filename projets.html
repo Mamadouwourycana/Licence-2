@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+  </head>
+  <body class="bg-black text-white font-['Playfair_Display']">
+
+```html
+<header class="fixed top-0 left-0 z-50 w-full bg-[#0A0A0A] border-b border-[#F20D45]/40">
+
+  <nav class="max-w-6xl mx-auto min-h-[65px] px-4 flex justify-between items-center">
+
+    <!-- Logo -->
+    <div class="w-10 h-10 rounded-full overflow-hidden">
+      <img
+        src="8b66ccbb8b6226847404d8dd4a8d687b.jpg"
+        alt="Logo"
+        class="w-full h-full object-cover"
+      />
+    </div>
+
+    <!-- Navigation ordinateur -->
+    <div class="hidden md:flex items-center gap-6 text-sm">
+      <a href="index.html" class="hover:text-[#F20D45]">Accueil</a>
+      <a href="A propos.html" class="hover:text-[#F20D45]">À propos</a>
+      <a href="projets.html" class="hover:text-[#F20D45]">Projets</a>
+      <a href="#competences" class="hover:text-[#F20D45]">Compétences</a>
+      <a href="#contact" class="hover:text-[#F20D45]">Contact</a>
+    </div>
+
+    <!-- Bouton hamburger mobile -->
+    <button onclick="document.getElementById('mobileMenu').classList.toggle('hidden')"
+      class="md:hidden text-white text-3xl">
+      ☰
+    </button>
+
+  </nav>
+
+  <!-- Menu mobile -->
+  <div id="mobileMenu" class="hidden md:hidden bg-[#0A0A0A] border-t border-[#F20D45]/40 p-5">
+
+    <div class="flex flex-col gap-5 text-sm">
+      <a href="index.html" class="hover:text-[#F20D45]">Accueil</a>
+      <a href="A propos.html" class="hover:text-[#F20D45]">À propos</a>
+      <a href="projets.html" class="hover:text-[#F20D45]">Projets</a>
+      <a href="#competences" class="hover:text-[#F20D45]">Compétences</a>
+      <a href="#contact" class="hover:text-[#F20D45]">Contact</a>
+    </div>
+
+  </div>
+
+</header>
+```
+
+
+
+    <section id="projets" class="bg-black text-white px-8 md:px-20 py-24">
+      <div class="max-w-6xl mx-auto">
+        <!-- En-tête -->
+        <div
+          class="flex flex-col md:flex-row justify-between md:items-end gap-6 mb-14"
+        >
+          <div>
+            <p
+              class="block text-[#F20D45] text-sm font-semibold tracking-widest uppercase mb-3"
+            >
+              Mon travail
+            </p>
+
+            <h2 class="text-4xl md:text-5xl font-bold">
+              Mes
+              <span class="block text-[#F20D45] font-['Playfair_Display']"
+                >projets.</span
+              >
+            </h2>
+
+            <p class="text-gray-400 mt-5 max-w-xl font-['Playfair_Display']">
+              Découvrez quelques projets réalisés dans le cadre de mon
+              apprentissage et de ma passion pour le développement informatique.
+            </p>
+          </div>
+          <a
+            href="#contact"
+            class="block text-[#F20D45] hover:text-white transition font-['Playfair_Display']"
+          >
+            Collaborons ensemble →
+          </a>
+        </div>
+
+        <!-- Cartes des projets -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <!-- Projet 1 -->
+          <div
+            class="group border border-white/10 bg-[#0D0D0D] rounded-xl overflow-hidden"
+          >
+            <div class="h-56 bg-[#141414] overflow-hidden">
+              <img
+                src="projet_gestion_scolaire (1).png"
+                alt="Gestion scolaire"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+              />
+            </div>
+
+            <div class="p-6">
+              <div class="flex justify-between items-center mb-4">
+                <span
+                  class="text-xs text-white bg-[#F20D45] px-3 py-1 rounded-full font-['Playfair_Display']"
+                >
+                  Application Web
+                </span>
+
+              </div>
+
+              <h3 class="text-xl font-semibold mb-3 font-['Playfair_Display']">
+                Gestion Scolaire
+              </h3>
+
+              <p
+                class="text-gray-400 text-sm leading-7 mb-5 font-['Playfair_Display']"
+              >
+                Une application de gestion scolaire permettant de gérer les
+                étudiants, les classes et le suivi scolaire.
+              </p>
+
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span
+                  class="text-xs text-gray-300 border border-white/10 px-3 py-1 rounded-md font-['Playfair_Display']"
+                  >PHP</span
+                >
+                <span
+                  class="text-xs text-gray-300 border border-white/10 px-3 py-1 rounded-md font-['Playfair_Display']"
+                  >MySQL</span
+                >
+                <span
+                  class="text-xs text-gray-300 border border-white/10 px-3 py-1 rounded-md font-['Playfair_Display']"
+                  >Tailwind CSS</span
+                >
+              </div>
+
+              <a
+                href="#"
+                class="text-sm block text-[#F20D45] hover:text-white transition font-['Playfair_Display']"
+              >
+                Voir le projet ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Projet 2 -->
+          <div
+            class="group border border-white/10 bg-[#0D0D0D] rounded-xl overflow-hidden"
+          >
+            <div class="h-56 bg-[#141414] overflow-hidden">
+              <img
+                src="projet_portfolio.png"
+                alt="Gestion de produits"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+              />
+            </div>
+
+            <div class="p-6">
+              <div class="flex justify-between items-center mb-4">
+                <span
+                  class="text-xs text-white bg-[#F20D45] px-3 py-1 rounded-full font-['Playfair_Display']"
+                >
+                  Application Web
+                </span>
+
+              </div>
+
+              <h3 class="text-xl font-semibold mb-3 font-['Playfair_Display']">
+                Gestion de Produits
+              </h3>
+
+              <p class="text-gray-400 text-sm font-['Playfair_Display'] mb-5">
+                Une application permettant d'ajouter, de consulter et de gérer
+                des produits avec leurs catégories et leurs stocks.
+              </p>
+
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span
+                  class="text-xs text-gray-300 border border-white/10 px-3 py-1 rounded-md font-['Playfair_Display']"
+                  >PHP</span
+                >
+                <span
+                  class="text-xs text-gray-300 border border-white/10 px-3 py-1 rounded-md font-['Playfair_Display']"
+                  >Tailwind CSS</span
+                >
+                <span
+                  class="text-xs text-gray-300 border border-white/10 px-3 py-1 rounded-md font-['Playfair_Display']"
+                  >Session</span
+                >
+              </div>
+
+              <a
+                href="#"
+                class="text-sm block text-[#F20D45] hover:text-white transition font-['Playfair_Display']"
+              >
+                Voir le projet ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Projet 3 -->
+          <div
+            class="group border border-white/10 bg-[#0D0D0D] rounded-xl overflow-hidden"
+          >
+            <div class="h-56 bg-[#141414] overflow-hidden">
+              <img
+                src="projet_resto_awa.png"
+                alt="Site restaurant"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+              />
+            </div>
+
+            <div class="p-6">
+              <div class="flex justify-between items-center mb-4">
+                <span
+                  class="text-xs text-white bg-[#F20D45] px-3 py-1 rounded-full font-['Playfair_Display']"
+                >
+                  Site Web
+                </span>
+
+              </div>
+
+              <h3 class="text-xl font-semibold mb-3 font-['Playfair_Display']">
+                Restaurant Awa
+              </h3>
+
+              <p
+                class="text-gray-400 text-sm leading-7 mb-5 font-['Playfair_Display']"
+              >
+                Un site web de restaurant mettant en valeur la cuisine
+                sénégalaise et permettant de découvrir les plats.
+              </p>
+
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span
+                  class="text-xs text-gray-300 border border-white/10 px-3 py-1 rounded-md font-['Playfair_Display']"
+                  >WordPress</span
+                >
+                <span
+                  class="text-xs text-gray-300 border border-white/10 px-3 py-1 rounded-md font-['Playfair_Display']"
+                  >WooCommerce</span
+                >
+                <span
+                  class="text-xs text-gray-300 border border-white/10 px-3 py-1 rounded-md font-['Playfair_Display']"
+                  >CSS</span
+                >
+              </div>
+
+              <a
+                href="#"
+                class="text-sm block text-[#F20D45] hover:text-white transition font-['Playfair_Display']"
+              >
+                Voir le projet ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
