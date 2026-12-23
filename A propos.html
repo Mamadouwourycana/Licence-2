@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Camara</title>
+  </head>
+  <body class="bg-black text-white font-['Playfair_Display']" >
+
+     <header
+      class="fixed top-0 left-0 z-50 w-full bg-[#0A0A0A] border-b border-[#F20D45]/40"
+    >
+      <nav
+        class="max-w-6xl mx-auto min-h-[65px] px-4 flex justify-between items-center"
+      >
+        <div class="w-10 h-10 rounded-full overflow-hidden">
+          <img
+            src="8b66ccbb8b6226847404d8dd4a8d687b.jpg"
+            alt="Logo"
+            class="w-full h-full object-cover"
+          />
+        </div>
+
+        <div
+          class="flex flex-wrap justify-end items-center gap-3 md:gap-6 text-xs md:text-sm"
+        >
+          <a href="index.html" class="hover:text-[#F20D45]">Accueil</a>
+          <a href="A propos.html" class="hover:text-[#F20D45]">À propos</a>
+          <a href="#projets" class="hover:text-[#F20D45]">Projets</a>
+          <a href="#competences" class="hover:text-[#F20D45]">Compétences</a>
+          <a href="#contact" class="hover:text-[#F20D45]">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+
+    <section id="about" class="bg-black text-white px-8 md:px-20 py-24">
+
+    <div class="max-w-6xl mx-auto">
+
+        <!-- Titre -->
+        <div class="mb-16">
+            <p class="block text-[#F20D45] text-sm font-semibold tracking-widest uppercase mb-3">
+                Découvrez mon parcours
+            </p>
+
+            <h2 class="text-4xl md:text-4xl font-bold">
+                À propos de <span class="block text-[#F20D45]">moi</span>
+            </h2>
+        </div>
+
+        <!-- Contenu -->
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+
+            <!-- Présentation -->
+            <div>
+                <h3 class="text-2xl md:text-3xl font-semibold mb-6">
+                    Bonjour, je suis
+                    <span class="block text-[#F20D45]">Mamadou Woury Camara</span>
+                </h3>
+
+                <p class="text-gray-400 leading-8 mb-6">
+                    Étudiant en deuxième année de Génie Logiciel,
+                    passionné par le développement web et mobile.
+                    J'aime transformer les idées en solutions numériques
+                    modernes, utiles et innovantes.
+                </p>
+
+                <p class="text-gray-400 leading-8 mb-8">
+                    Mon objectif est de développer mes compétences,
+                    relever de nouveaux défis et concevoir des applications
+                    qui répondent aux besoins réels des utilisateurs.
+                    Je m'intéresse également à l'intelligence artificielle
+                    et aux nouvelles technologies.
+                </p>
+                <a href="#contact"
+                   class="inline-block bg-[#F20D45] hover:bg-violet-700
+                          px-7 py-3 rounded-lg font-medium transition">
+                    Me contacter →
+                </a>
+            </div>
+
+            <!-- Informations -->
+            <div class="grid grid-cols-2 gap-5">
+
+                <div class="border border-white/10 bg-white/[0.03] p-7 rounded-xl">
+                    <h4 class="text-3xl font-bold block text-[#F20D45] mb-3">02+</h4>
+                    <p class="text-gray-400 text-sm">Années d'apprentissage</p>
+                </div>
+
+                <div class="border border-white/10 bg-white/[0.03] p-7 rounded-xl">
+                    <h4 class="text-3xl font-bold block text-[#F20D45] mb-3">Web</h4>
+                    <p class="text-gray-400 text-sm">Développement web</p>
+                </div>
+
+                <div class="border border-white/10 bg-white/[0.03] p-7 rounded-xl">
+                    <h4 class="text-3xl font-bold block text-[#F20D45] mb-3">Mobile</h4>
+                    <p class="text-gray-400 text-sm">Développement mobile</p>
+                </div>
+
+                <div class="border border-white/10 bg-white/[0.03] p-7 rounded-xl">
+                    <h4 class="text-3xl font-bold block text-[#F20D45] mb-3">AI</h4>
+                    <p class="text-gray-400 text-sm">Intelligence artificielle</p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+  </body>
+</html>
